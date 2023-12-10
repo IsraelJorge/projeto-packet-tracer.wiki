@@ -1,6 +1,9 @@
 <table>
   <tr>
-    <td rowspan="4"><img src="./assets/ifma.jpg" alt="IFMA Logo" style="width:300px;"></td>
+    <td rowspan="4">
+       <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/ifma.jpg" alt="IFMA Logo" 
+        style="width:100px; height: 100px;">
+</td>
     <td>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</td>
   </tr>
   <tr>
@@ -45,7 +48,7 @@ O proprietário informou que são 25 computadores e solicitou a você a lista de
 - 3 Switch's Multi-Layer com portas de rede Gigabit Ethernet.
 - 1 Roteador com 3 placas de rede Gigabit Ethernet.
 
-<img src="./assets/equipamentos-1.png" alt="Equipamentos" >
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/equipamentos-1.png" alt="Equipamentos" >
 
 Todos os equipamentos foram modificados para possuírem portas de rede Gigabit Ethernet pois o cliente quer uma rede eficiente para a transferência de grandes volumes de arquivos.
 
@@ -53,15 +56,15 @@ Todos os equipamentos foram modificados para possuírem portas de rede Gigabit E
 
 A estrutura da rede foi projetada seguindo o modelo de topologia estrela, no qual os Switch's desempenharam o papel centralizador para cada grupo de classe. Os dispositivos foram organizados e conectados diretamente por meio de cabos.
 
-<img src="./assets/organizacao-rede-1.png" alt="Organização" >
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/organizacao-rede-1.png" alt="Organização" >
 
 #### Configuração da Rede 1
 
 Os computadores da Rede 1 foram configurados para rede 10.100.101.0/24 com Ip's de Classe A de 10.100.101.2 a 10.100.101.11
 
 <div style="display: flex; justify-items: center; align-items: center; flex-direction: column;" >
-  <img src="./assets/rede-1.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
-  <img src="./assets/cf-A.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-1.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-A.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
 </div>
 
 #### Configuração da Rede 2
@@ -69,8 +72,8 @@ Os computadores da Rede 1 foram configurados para rede 10.100.101.0/24 com Ip's 
 Os computadores da Rede 2 foram configurados para rede 172.16.0.0/24 com Ip's de Classe A de 172.16.0.2 a 172.16.0.11
 
 <div style="display: flex; justify-items: center; align-items: center; flex-direction: column;" >
-  <img src="./assets/rede-2.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
-  <img src="./assets/cf-b.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-2.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-b.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
 </div>
 
 #### Configuração da Rede 3
@@ -78,8 +81,8 @@ Os computadores da Rede 2 foram configurados para rede 172.16.0.0/24 com Ip's de
 Os computadores da Rede 3 foram configurados para rede 192.168.2.0/24 com Ip's de Classe A de 192.168.2.2 a 192.168.2.6
 
 <div style="display: flex; justify-items: center; align-items: center; flex-direction: column;" >
-  <img src="./assets/rede-3.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
-  <img src="./assets/cf-c.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-3.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-c.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
 </div>
 
 #### Conectando as três Redes
@@ -89,18 +92,18 @@ Para interligar as três redes foi empregado um roteador para interligar as trê
 <div style="display: flex; justify-items: center; flex-direction: column;" >
  <ul>
  <li style="margin-bottom:30px;">
-  Rede 1 (Classe A)
-   <img src="./assets/r1.png" style="display: block;" alt="Organização" >
+  <div>Rede 1 (Classe A)</div>
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/r1.png" style="display: block;" alt="Organização" >
  </li>
 
  <li style="margin-bottom:30px;">
-  Rede 2 (Classe B)
-    <img src="./assets/r2.png" style="display: block;" alt="Organização" >
+  <div>Rede 2 (Classe B)</div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/r2.png" style="display: block;" alt="Organização" >
  </li>
 
  <li>
-  Rede 3 (Classe C)
-    <img src="./assets/r3.png" style="display: block;" alt="Organização" >
+  <div>Rede 3 (Classe C)</div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/r3.png" style="display: block;" alt="Organização" >
  </li>
  
  </ul>
