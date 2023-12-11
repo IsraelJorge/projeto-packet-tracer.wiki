@@ -180,7 +180,7 @@ No entanto, ao realizar os testes entre computadores de redes distintas, observa
 <br />
 <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s-1_2.gif"   alt="Organização" >
 
-## Conclusão do Cenário Proposto:
+## Conclusão do Cenário Proposto
 
 Após a configuração e implementação da rede para a Empresa EHNOS, os testes de ping realizados ofereceram insights cruciais sobre a conectividade e desempenho. No âmbito das redes internas (Classe A, B e C), os resultados demonstraram uma comunicação robusta, evidenciada pelo recebimento de 100% dos pacotes, indicando uma sólida configuração intra-rede.
 
