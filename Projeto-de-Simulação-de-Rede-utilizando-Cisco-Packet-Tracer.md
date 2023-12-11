@@ -134,7 +134,7 @@ Nesta etapa vamos utilizar a ferramenta que é usada para testar a conectividade
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-5.png" width="500" height="700"  alt="Organização" >
 </div>
 
-#### Entre os Computadores na Rede 2 (Classe B):
+### Entre os Computadores na Rede 2 (Classe B):
 
 - **Na mesma Rede**
 <div>
@@ -153,7 +153,7 @@ Nesta etapa vamos utilizar a ferramenta que é usada para testar a conectividade
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-5.png" width="500" height="700"  alt="Organização" >
 </div>
 
-#### Entre os Computadores na Rede 3 (Classe C):
+### Entre os Computadores na Rede 3 (Classe C):
 
 - **Na mesma Rede**
 <div>
