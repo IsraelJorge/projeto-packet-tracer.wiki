@@ -117,55 +117,55 @@ Nesta etapa vamos utilizar a ferramenta que é usada para testar a conectividade
 
 ### Entre os Computadores na Rede 1 (Classe A):
 
-- **Na mesma Rede**
+#### Na mesma Rede
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-1.png" width="500" height="700"  alt="Organização" >
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-2.png" width="500" height="700" alt="Organização" >
    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-3.png"width="500" height="200"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe B**
+#### Com a Rede de Classe B
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-4.png" width="500" height="700"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe C**
+#### Com a Rede de Classe C
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-5.png" width="500" height="700"  alt="Organização" >
 </div>
 
 ### Entre os Computadores na Rede 2 (Classe B):
 
-- **Na mesma Rede**
+#### Na mesma Rede
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-1.png" width="500" height="700"  alt="Organização" >
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-2.png" width="500" height="700" alt="Organização" >
    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-3.png"width="500" height="200"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe A**
+#### Com a Rede de Classe A
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-4.png" width="500" height="700"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe C**
+#### Com a Rede de Classe C
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-5.png" width="500" height="700"  alt="Organização" >
 </div>
 
 ### Entre os Computadores na Rede 3 (Classe C):
 
-- **Na mesma Rede**
+#### Na mesma Rede
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-1.png" width="500" height="700"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe A**
+#### Com a Rede de Classe A
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-4.png" width="500" height="700"  alt="Organização" >
 </div>
 
-- **Com a Rede de Classe B**
+### Com a Rede de Classe B
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-5.png" width="500" height="700"  alt="Organização" >
 </div>
