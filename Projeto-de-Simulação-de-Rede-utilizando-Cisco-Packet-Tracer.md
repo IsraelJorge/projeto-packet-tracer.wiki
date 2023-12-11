@@ -165,7 +165,7 @@ Nesta etapa vamos utilizar a ferramenta que é usada para testar a conectividade
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-4.png" width="500" height="700"  alt="Organização" >
 </div>
 
-### Com a Rede de Classe B
+#### Com a Rede de Classe B
 <div>
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-5.png" width="500" height="700"  alt="Organização" >
 </div>
