@@ -174,7 +174,7 @@ Após a realização abrangente dos testes utilizando o comando "ping" entre os 
 
 No entanto, ao realizar os testes entre computadores de redes distintas, observamos uma consistente perda de 1 pacote. Este padrão sugere que pode haver um desafio específico na comunicação inter-redes, possivelmente atribuível a configurações de roteamento ou outros fatores de infraestrutura.
 
-## Testes de no modo simulação do Packet Tracer
+## Testes no modo simulação do Packet Tracer
 
 <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s-1_1.gif" style="margin-bottom:30px;"   alt="Organização" >
 <br />
