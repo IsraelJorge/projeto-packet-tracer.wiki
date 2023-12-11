@@ -80,7 +80,7 @@ Os computadores da Rede 2 foram configurados para rede 172.16.0.0/24 com Ip's de
 
 ### Configuração da Rede 3
 
-Os computadores da Rede 3 foram configurados para rede 192.168.2.0/24 com Ip's de Classe A de 192.168.2.2 a 192.168.2.7
+Os computadores da Rede 3 foram configurados para rede 192.168.2.0/24 com Ip's de Classe A de 192.168.2.2 a 192.168.2.6
 
 <div style="display: flex; justify-items: center; align-items: center; flex-direction: column;" >
   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-3.png" style="display: block; width: 70%; margin: 0 auto;" alt="Organização" >
@@ -110,3 +110,81 @@ Para interligar as três redes foi empregado um roteador para interligar as trê
  
  </ul>
 </div>
+
+## Testes de Ping
+
+Nesta etapa vamos utilizar a ferramenta que é usada para testar a conectividade entre dois dispositivos em uma rede, como computadores ou servidores.
+
+### Entre os Computadores na Rede 1 (Classe A):
+
+- **Na mesma Rede**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-1.png" width="500" height="700"  alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-2.png" width="500" height="700" alt="Organização" >
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-3.png"width="500" height="200"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe B**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-4.png" width="500" height="700"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe C**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-A-5.png" width="500" height="700"  alt="Organização" >
+</div>
+
+#### Entre os Computadores na Rede 2 (Classe B):
+
+- **Na mesma Rede**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-1.png" width="500" height="700"  alt="Organização" >
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-2.png" width="500" height="700" alt="Organização" >
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-3.png"width="500" height="200"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe A**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-4.png" width="500" height="700"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe C**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-B-5.png" width="500" height="700"  alt="Organização" >
+</div>
+
+#### Entre os Computadores na Rede 3 (Classe C):
+
+- **Na mesma Rede**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-1.png" width="500" height="700"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe A**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-4.png" width="500" height="700"  alt="Organização" >
+</div>
+
+- **Com a Rede de Classe B**
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t-C-5.png" width="500" height="700"  alt="Organização" >
+</div>
+
+Após a realização abrangente dos testes utilizando o comando "ping" entre os computadores nas redes designadas, os resultados fornecem uma visão esclarecedora do estado de conectividade. Notavelmente, constatamos que todos os testes efetuados dentro de uma mesma rede (Classe A, Classe B e Classe C) apresentaram sucesso, com 100% dos pacotes sendo recebidos.
+
+No entanto, ao realizar os testes entre computadores de redes distintas, observamos uma consistente perda de 1 pacote. Este padrão sugere que pode haver um desafio específico na comunicação inter-redes, possivelmente atribuível a configurações de roteamento ou outros fatores de infraestrutura.
+
+## Testes de no modo simulação do Packet Tracer
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s-1_1.gif" style="margin-bottom:30px;"   alt="Organização" >
+<br />
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s-1_2.gif"   alt="Organização" >
+
+## Conclusão do Cenário Proposto:
+
+Após a configuração e implementação da rede para a Empresa EHNOS, os testes de ping realizados ofereceram insights cruciais sobre a conectividade e desempenho. No âmbito das redes internas (Classe A, B e C), os resultados demonstraram uma comunicação robusta, evidenciada pelo recebimento de 100% dos pacotes, indicando uma sólida configuração intra-rede.
+
+No entanto, ao realizar os testes entre computadores de redes distintas, foi observada uma perda consistente de 1 pacote. Esse comportamento aponta para possíveis desafios na interconexão das redes, como configurações de roteamento ou políticas de segurança entre as classes de redes.
+
+# Anexos
+<a href="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/rede-parte-1.pkt" download>Arquivo do 1° Cenário</a>
