@@ -29,7 +29,7 @@ Na Empresa EHNOS, o proprietário expressou o desejo de conectar todos os comput
 
 O proprietário informou que são 25 computadores e solicitou a você a lista de requisitos para montar a rede, o layout completo da estrutura e uma rede eficiente para a transferência de grandes volumes de arquivos.
 
-### Notas Importantes:
+## Notas Importantes:
 
 - **A rede deverá ter endereços LAN das três classes:**
 
@@ -190,7 +190,7 @@ No entanto, ao realizar os testes entre computadores de redes distintas, foi obs
 
 Este segundo cenário nos desafia a criar uma nova rede na filial recém-inaugurada da empresa EHNOS, incorporando 20 computadores, dois roteadores Wi-Fi e um servidor DHCP para atender às demandas crescentes. A necessidade de comunicação total entre os prédios exige a configuração cuidadosa de endereços IP distintos para evitar conflitos, além de assegurar conectividade à internet e a capacidade de compartilhamento de arquivos entre as duas redes.
 
-#### Notas Importantes:
+## Notas Importantes:
 
 - **Mais 20 computadores, sendo 1 com serviço de endereços automáticos para esta nova rede, e mais 2 roteadores WiFi.**
 - **Dos 20 computadores, 15 são computadores e 5 são por Wifi (notebooks).**
