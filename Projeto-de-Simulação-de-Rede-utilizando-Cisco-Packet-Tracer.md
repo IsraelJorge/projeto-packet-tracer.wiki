@@ -255,7 +255,7 @@ Para os notebooks da Sala de Reunião 2 foi criada a rede de Classe B 172.16.10.
 
 <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-n-1.png"  width="500" alt="Equipamentos" >
 
-### Conectando as três Redes
+## Conectando as três Redes
 
 Para interligar as três redes foi empregado um roteador para interligar as três redes, desempenhando o papel de gateway. Cada rede estabelece conexão com o roteador através de uma porta, conforme a seguinte configuração:
 
