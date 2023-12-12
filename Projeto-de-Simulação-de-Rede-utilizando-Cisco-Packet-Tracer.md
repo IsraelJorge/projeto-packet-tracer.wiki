@@ -23,7 +23,7 @@
 
 Esta Wiki apresenta o projeto de simulação de rede desenvolvido para disciplina de Redes de Computadores I. O principal objetivo deste projeto é proporcionar uma experiência prática abrangente na configuração e administração de uma rede de computadores. O ambiente de simulação será construído utilizando a ferramenta Cisco Packet Tracer, que oferece a oportunidade de aplicar de maneira concreta os conhecimentos adquiridos ao longo da disciplina de Redes de Computadores I.
 
-## Cenário proposto - 1 parte
+# Cenário proposto - 1° parte
 
 Na Empresa EHNOS, o proprietário expressou o desejo de conectar todos os computadores da empresa em uma rede com acesso à internet. Para solucionar esse desafio, você foi contratado como responsável pela tecnologia para organizar e montar toda a rede.
 
@@ -186,5 +186,249 @@ Após a configuração e implementação da rede para a Empresa EHNOS, os testes
 
 No entanto, ao realizar os testes entre computadores de redes distintas, foi observada uma perda consistente de 1 pacote. Esse comportamento aponta para possíveis desafios na interconexão das redes, como configurações de roteamento ou políticas de segurança entre as classes de redes.
 
+# Cenário proposto - 2° parte
+
+Este segundo cenário nos desafia a criar uma nova rede na filial recém-inaugurada da empresa EHNOS, incorporando 20 computadores, dois roteadores Wi-Fi e um servidor DHCP para atender às demandas crescentes. A necessidade de comunicação total entre os prédios exige a configuração cuidadosa de endereços IP distintos para evitar conflitos, além de assegurar conectividade à internet e a capacidade de compartilhamento de arquivos entre as duas redes.
+
+#### Notas Importantes:
+
+- **Mais 20 computadores, sendo 1 com serviço de endereços automáticos para esta nova rede, e mais 2 roteadores WiFi.**
+- **Dos 20 computadores, 15 são computadores e 5 são por Wifi (notebooks).**
+- **Dos 20 computadores, 15 com IP Classe A, e 5 com WiFi classe B.**
+- **Realizar os testes de Ping entre todos os novos computadores.**
+- **Realizar testes no modo simulação do Packet Tracer.**
+
+## Equipamentos utilizados
+
+- 15 computadores com o sistema operacional Windows com portas de rede Gigabit Ethernet.
+- 5 Notebooks com o sistema operacional Windows e placa de rede sem fio (Wi-Fi).
+- 2 Access Point com portas de rede Gigabit Ethernet.
+- 1 Switch Multi-Layer com portas de rede Gigabit Ethernet.
+- 1 Roteador com 3 placas de rede Gigabit Ethernet.
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/euipamentos-rede-2.png" alt="Equipamentos" >
+
+Todos os equipamentos foram modificados para possuírem portas de rede Gigabit Ethernet pois o cliente quer uma rede eficiente para a transferência de grandes volumes de arquivos.
+
+## Organização dos Dispositivos
+
+A estrutura da rede foi projetada seguindo o modelo de topologia estrela, no qual os Switch's desempenharam o papel centralizador para cada grupo de classe. Os dispositivos foram organizados e conectados diretamente por meio de cabos.
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/organização-rede-2.png" alt="Equipamentos" >
+
+## Configurando o Servidor DHCP
+
+O servidor DHCP irá atribuir automaticamente configurações de rede para dispositivos conectados, com os ip's de Classe A
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-dhcp.png"  width="500" alt="Equipamentos" >
+
+### Configuração do Servidor DHCP
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-dhcp.png"  width="500" alt="Equipamentos" >
+
+#### Computador Conectado a rede
+
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/dhcp-c.png"  width="500" alt="Equipamentos" >
+
+### Configurando as Redes sem fio (wi-fi)
+
+A rede sem fio construída utilizando os Access Point's
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-sem-fio.png"  width="500" alt="Equipamentos" >
+
+Os notebooks foram autenticados nessas redes por meio da configuração dos Access Point's, sendo designado um ponto de acesso para cada sala de reunião.
+
+<div>
+  <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-p-1.png" width="500"   alt="Organização" >
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-p-2.png" width="500"   alt="Organização" >
+</div>
+
+#### Sala de Reunião 1
+
+Para os notebooks da Sala de Reunião 1 foi criada a rede de Classe B 172.17.10.0/24
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-n.png"  width="500" alt="Equipamentos" >
+
+#### Sala de Reunião 2
+
+Para os notebooks da Sala de Reunião 2 foi criada a rede de Classe B 172.16.10.0/24
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/cf-n-1.png"  width="500" alt="Equipamentos" >
+
+### Conectando as três Redes
+
+Para interligar as três redes foi empregado um roteador para interligar as três redes, desempenhando o papel de gateway. Cada rede estabelece conexão com o roteador através de uma porta, conforme a seguinte configuração:
+
+<div >
+ <ul>
+ <li style="margin-bottom:30px;">
+<div>
+  Rede do Servidor DHCP
+</div>
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/re1.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+
+ <li style="margin-bottom:30px;">
+<div>
+  Rede da sala de reunião 1
+</div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/re2.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+
+ <li>
+<div>
+   Rede da sala de reunião 2
+</div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/re3.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+ </ul>
+</div>
+
+## Estabelecendo a conexão da filial à Matriz da Empresa.
+
+A integração da filial com o ambiente externo foi realizada por meio da configuração de endereço IP entre a filial e o provedor de internet.
+
+<div  >
+ <ul>
+ <li style="margin-bottom:30px;">
+ <div>
+  Placa de rede conectada a filial foi configurada da seguinte maneira:
+ </div>
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/f1.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+
+ <li style="margin-bottom:30px;">
+   <div>
+   Placas de rede conectadas ao provedor foram configuradas da seguinte maneira:
+    </div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/p1.png" width="600" style="display: block;" alt="Organização" >
+     <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/p2.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+
+ <li>
+    <div>
+   Placa de rede conectada ao matriz foi configurada da seguinte maneira:
+    </div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/f2.png" width="600" style="display: block;" alt="Organização" >
+ </li>
+ </ul>
+</div>
+
+### Configuração das rotas estáticas
+
+Para obter a conexão entre a filial e a matriz é necessário configurar as rotas estáticas no Roteadores
+
+<div >
+ <ul>
+ <li style="margin-bottom:30px;">
+ <div>
+  Rotas estáticas no Roteador da filial:
+</div>
+   <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rs1.png" width="400" style="display: block;" alt="Organização" >
+ </li>
+
+ <li style="margin-bottom:30px;">
+<div>
+    Rotas estáticas no Roteador do provedor:
+    </div>
+     <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rs2.png" width="400" style="display: block;" alt="Organização" >
+ </li>
+
+ <li>
+<div>
+    Rotas estáticas no Roteador da Matriz:
+    </div>
+    <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rs3.png" width="400" style="display: block;" alt="Organização" >
+ </li>
+ </ul>
+</div>
+
+### Testando conexão com a Internet
+
+- Testando acesso de um computador a Internet
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/inter.png" width="500" style="display: block;" alt="Organização" >
+
+## Testes de Ping
+
+Como no primeiro cenário para os testes vamos utilizar a ferramenta ping
+
+### Entre Computadores da Rede da Classe B
+
+#### Na mesma Rede
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t2-1.png" width="400" alt="Organização" >
+
+#### Com a sala de reunião 1
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t2-2.png" width="400" alt="Organização" >
+
+#### Com a sala de reunião 2
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t2-3.png" width="400" alt="Organização" >
+
+#### Com a Matriz
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t2-4.png" width="400" alt="Organização" >
+
+### Entre Computadores da Sala de reunião 1
+
+#### Na mesma Rede
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t3-1.png" width="400" alt="Organização" >
+
+#### Com os Computadores da Rede da Classe B
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t3-2.png" width="400" alt="Organização" >
+
+#### Com a sala de reunião 2
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t3-3.png" width="400" alt="Organização" >
+
+#### Com a Matriz
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t3-4.png" width="400" alt="Organização" >
+
+### Entre Computadores da Sala de reunião 2
+
+#### Na mesma Rede
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t4-1.png" width="400" alt="Organização" >
+
+#### Com os Computadores da Rede da Classe B
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t4-2.png" width="400" alt="Organização" >
+
+#### Com a sala de reunião 1
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t4-3.png" width="400" alt="Organização" >
+
+#### Com a Matriz
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/t4-4.png" width="400" alt="Organização" >
+
+## Testes de no modo simulação do Packet Tracer
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s3.gif" style="margin-bottom:40px;"   alt="Organização" >
+<br />
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/s4.gif"   alt="Organização" >
+
+Em conclusão, os testes de ping realizados entre as redes internas apresentaram um desempenho excepcional, com uma taxa de entrega de 100% dos pacotes. Contudo, observou-se uma variação nos resultados ao realizar testes entre redes diferentes, onde alguns pacotes foram perdidos.
+
+# Conclusão Geral
+
+<img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/rede-fina.png"   alt="Organização" >
+
+Ao longo do desenvolvimento e implementação da rede na Empresa EHNOS, observou-se um sucesso significativo na conexão e operação dos sistemas. Inicialmente, atendemos à demanda do proprietário para integrar 25 computadores em uma rede eficiente e rápida. Para isso, foram utilizados equipamentos como HUBs e Switches, garantindo uma comunicação estável e a distribuição adequada de endereços IP, considerando as classes A, B e C.
+
+Os testes de Ping realizados dentro de cada rede evidenciaram respostas satisfatórias, com uma eficiência de 100%, indicando uma comunicação eficaz entre os dispositivos. No entanto, durante os testes entre redes distintas, identificamos a ocorrência de ocasionais perdas de pacotes, possivelmente relacionadas à complexidade da interconexão entre as classes de IP.
+
+Posteriormente, com o crescimento da empresa e a expansão para um novo prédio, enfrentamos o desafio de criar uma nova rede interligando as filiais. Neste cenário, introduzimos 20 novos dispositivos, incluindo notebooks com WiFi, roteadores e uma configuração específica de IPs para atender às necessidades do ambiente. Os testes de Ping entre esses novos dispositivos revelaram em sua maioria respostas positivas, com apenas algumas instâncias de perda de pacotes ao realizar a comunicação entre redes diferentes.
+
+Em suma, o desempenho geral da rede é considerado satisfatório, com respostas eficientes nos testes de Ping. Recomenda-se uma análise mais detalhada das configurações de roteamento e conectividade entre as redes distintas para minimizar as ocorrências de perda de pacotes. Em ambos os casos, a estrutura montada demonstrou ser eficiente na comunicação interna, permitindo à Empresa EHNOS desfrutar de uma rede robusta e capaz de atender às suas crescentes demandas.
+
+
 # Anexos
-<a href="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/rede-parte-1.pkt" download>Arquivo do 1° Cenário</a>
+<div><a href="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/rede-parte-1.pkt" download>Arquivo do 1° Cenário</a></div>
+<div><a href="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/rede-parte-2.pkt" download>Arquivo do 2° Cenário</a></div>
+
