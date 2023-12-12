@@ -49,6 +49,7 @@ O proprietário informou que são 25 computadores e solicitou a você a lista de
 - 2 Hubs com 4 com portas de rede Gigabit Ethernet.
 - 3 Switch's Multi-Layer com portas de rede Gigabit Ethernet.
 - 1 Roteador com 3 placas de rede Gigabit Ethernet.
+- Cabos straight-through
 
 <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/equipamentos-1.png" alt="Equipamentos" >
 
@@ -205,6 +206,7 @@ Este segundo cenário nos desafia a criar uma nova rede na filial recém-inaugur
 - 2 Access Point com portas de rede Gigabit Ethernet.
 - 1 Switch Multi-Layer com portas de rede Gigabit Ethernet.
 - 1 Roteador com 3 placas de rede Gigabit Ethernet.
+- Cabos straight-through
 
 <img src="https://github.com/IsraelJorge/projeto-packet-tracer/blob/main/assets/euipamentos-rede-2.png" alt="Equipamentos" >
 
